@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Shares and pricing | Bramblecut Farm CSA","description":"Compare Bramblecut Farm CSA shares for 2027: the Stand Card, Half, Full and Kitchen shares, with pay-in-4 plans, sliding-scale shares, SNAP at the stand and an FAQ."});

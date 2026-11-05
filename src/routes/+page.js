@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Bramblecut Farm | Organic CSA shares, farm stand and farm dinners","description":"Bramblecut Farm grows certified organic vegetables on 22 acres near Viroqua, Wisconsin. Join the CSA for twenty weekly crates, stop by the farm stand, or eat at a farm dinner."});

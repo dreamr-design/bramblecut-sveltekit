@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Write to the farm | Bramblecut Farm","description":"Write to Bramblecut Farm about CSA shares, farm dinners or a tour. Find the farm stand on County Road B near Viroqua, Wisconsin, its hours, and Thursday pickup times."});
