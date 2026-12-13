@@ -1,5 +1,5 @@
 <script module>
-  export const metadata = {"title":"Six squash, six ways: a cook's guide to the October crate","date":"2026-10-07","description":"Delicata you eat skin and all, kabocha that wants a hot oven, and the one that needs three more weeks on your counter. A cheat sheet from the field kitchen.","cover":"img/veg/squash.svg"};
+  export const metadata = {"title":"Six squash, six ways: a cook's guide to the October crate","date":"2026-10-07","description":"Delicata you eat skin and all, kabocha that wants a hot oven, and the one that needs three more weeks on your counter. A cheat sheet from the field kitchen.","cover":"img/veg/squash.svg","alt":"A delicata squash lying on its side, cream with bold green stripes"};
 </script>
 
 <script>

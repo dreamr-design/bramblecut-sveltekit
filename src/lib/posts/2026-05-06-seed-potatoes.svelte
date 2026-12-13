@@ -1,5 +1,5 @@
 <script module>
-  export const metadata = {"title":"Forty rows of seed potatoes, and why we wait for the oaks","date":"2026-05-06","description":"Potatoes go in when the oak leaves are the size of a squirrel's ear. How we cut and cure 1,800 pounds of seed, and the old tractor that plants them.","cover":"img/veg/potato.svg"};
+  export const metadata = {"title":"Forty rows of seed potatoes, and why we wait for the oaks","date":"2026-05-06","description":"Potatoes go in when the oak leaves are the size of a squirrel's ear. How we cut and cure 1,800 pounds of seed, and the old tractor that plants them.","cover":"img/veg/potato.svg","alt":"A plump red potato with dark eyes, printed in red and green ink"};
 </script>
 
 <script>

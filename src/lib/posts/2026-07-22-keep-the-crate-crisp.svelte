@@ -1,5 +1,5 @@
 <script module>
-  export const metadata = {"title":"Keep the crate crisp: storing roots and greens","date":"2026-07-22","description":"Cut the beet tops the day you get home and the beets keep a month. A one-page guide to making Thursday's crate last until the next one.","cover":"img/veg/beet.svg"};
+  export const metadata = {"title":"Keep the crate crisp: storing roots and greens","date":"2026-07-22","description":"Cut the beet tops the day you get home and the beets keep a month. A one-page guide to making Thursday's crate last until the next one.","cover":"img/veg/beet.svg","alt":"A red beet with its two leafy tops still attached and a short taproot"};
 </script>
 
 <script>

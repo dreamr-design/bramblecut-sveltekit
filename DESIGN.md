@@ -78,7 +78,7 @@ Keyframes: `thunk`. Every animation stops under `prefers-reduced-motion: reduce`
 - Text contrast at least 4.5:1 on every ground.
 - No horizontal scroll from 360px to 1440px wide.
 - No em dashes anywhere. Use a comma, a colon, parentheses or a new sentence.
-- Behavior lives in `assets/js/main.js`, never inline in the HTML.
+- Behavior lives in `assets/js/main.js`, never inline in HTML or SVG.
 - New sections reuse the existing tokens and class patterns before adding any.
 
 ## References

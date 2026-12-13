@@ -1,5 +1,5 @@
 <script module>
-  export const metadata = {"title":"Seven minutes of hail, and what the peppers did next","date":"2026-09-16","description":"The storm on September 8 shredded two beds of sweet peppers and missed the tomatoes by one fence line. What we lost, what we saved, and why your crate barely noticed.","cover":"img/veg/pepper.svg"};
+  export const metadata = {"title":"Seven minutes of hail, and what the peppers did next","date":"2026-09-16","description":"The storm on September 8 shredded two beds of sweet peppers and missed the tomatoes by one fence line. What we lost, what we saved, and why your crate barely noticed.","cover":"img/veg/pepper.svg","alt":"A whole red sweet pepper with a curved green stem"};
 </script>
 
 <script>

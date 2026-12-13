@@ -42,7 +42,7 @@ Write the finished static site to `build/`:
 npm run build
 ```
 
-The site title, description and every service setting live in `src/lib/site.js`. Each page is a `+page.svelte` under `src/routes/`, its title and description in the `+page.js` beside it; the shared shell is `src/routes/+layout.svelte` and `src/app.html`; styles, scripts and images sit in `static/assets/`. Every page prerenders to plain HTML with no client-side router, so `static/assets/js/main.js` runs on every page load. Svelte reads a brace as code, so a `{` or `}` in page text is written `&#123;` or `&#125;`. Blog posts are `src/lib/posts/<slug>.svelte`, each opening with its title, date, description and cover in a `<script module>` block; `src/lib/blog.js` reads them newest first and pages them 6 at a time, `src/lib/BlogList.svelte` is the list and `src/routes/blog/[slug]/+page.svelte` shows one.
+Every service setting lives in `src/lib/site.js`, with the site title and description, which no page shows until your own markup reads them. Pages are `src/routes/<route>/+page.svelte`, each setting its title and description in the `+page.js` beside it; the shared shell is `src/routes/+layout.svelte` and `src/app.html`; styles, scripts and images sit in `static/assets/`. Every page prerenders to plain HTML with no client-side router, so `static/assets/js/main.js` runs on every page load. Svelte reads a brace as code, so a `{` or `}` in page text is written `&#123;` or `&#125;`. Blog posts are `src/lib/posts/<yyyy-mm-dd>-<slug>.svelte`, each opening with its title, date, description, cover and the cover's alt text in a `<script module>` block; `src/lib/blog.js` reads them newest first and pages them 6 at a time, `src/lib/BlogList.svelte` is the list and `src/routes/blog/[slug]/+page.svelte` shows one.
 
 To deploy, connect the repo to Netlify: the included `netlify.toml` runs that same build and publishes `build`. Any static host works the same way.
 
@@ -62,6 +62,8 @@ To deploy, connect the repo to Netlify: the included `netlify.toml` runs that sa
 - `/about/` About the farm
 - `/contact/` Write to the farm
 - `/blog/` Farm notes
+
+The pages show the email address support@dreamr.design: replace it with your own.
 
 ## Settings
 

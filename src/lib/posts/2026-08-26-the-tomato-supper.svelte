@@ -1,5 +1,5 @@
 <script module>
-  export const metadata = {"title":"Twelve heirlooms, one long table: notes from the Tomato Supper","date":"2026-08-26","description":"Forty guests, five courses and one very wet tablecloth. How we picked the twelve varieties, and the two going into every bed next year.","cover":"img/veg/tomato.svg"};
+  export const metadata = {"title":"Twelve heirlooms, one long table: notes from the Tomato Supper","date":"2026-08-26","description":"Forty guests, five courses and one very wet tablecloth. How we picked the twelve varieties, and the two going into every bed next year.","cover":"img/veg/tomato.svg","alt":"A wide, ribbed heirloom tomato, ripe red with its green stem on"};
 </script>
 
 <script>

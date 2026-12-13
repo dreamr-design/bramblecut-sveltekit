@@ -1,5 +1,5 @@
 <script module>
-  export const metadata = {"title":"14,000 cloves by hand: garlic planting week","date":"2026-10-21","description":"The last crate goes out tomorrow and next summer's garlic goes in this week. How we pick the seed heads, and why every clove is planted on our knees.","cover":"img/veg/garlic.svg"};
+  export const metadata = {"title":"14,000 cloves by hand: garlic planting week","date":"2026-10-21","description":"The last crate goes out tomorrow and next summer's garlic goes in this week. How we pick the seed heads, and why every clove is planted on our knees.","cover":"img/veg/garlic.svg","alt":"A head of garlic with red-streaked cloves, a cut green stem and short roots"};
 </script>
 
 <script>

@@ -12,9 +12,14 @@ const modules = import.meta.glob('./posts/*.svelte', { eager: true });
  */
 const longDate = (date) => new Date(date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
+// A post's slug: its file name less the extension and a leading yyyy-mm-dd- date
+function slugOf(fileName) {
+  return fileName.replace(/\.[^.]+$/, '').replace(/^\d{4}-\d{2}-\d{2}-/, '');
+}
+
 export const posts = Object.entries(modules)
   .map(([file, module]) => {
-    const slug = file.slice('./posts/'.length, -'.svelte'.length);
+    const slug = slugOf(file.slice('./posts/'.length));
     const { metadata } = module;
     return { ...metadata, slug, url: `/blog/${slug}/`, published: metadata.date, date: longDate(metadata.date), component: module.default };
   })

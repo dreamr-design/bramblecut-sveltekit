@@ -356,12 +356,18 @@ ul { padding: 0; margin: 0; list-style: none; }
   .post-card:nth-child(n) { transform: rotate(-1deg); }
   .post-card:nth-child(even) { transform: rotate(1deg); }
 }
-@media (max-width: 900px) {
+/* The full header at its tightest: less gap, so each label keeps to one line */
+@media (min-width: 1021px) and (max-width: 1100px) {
+  .nav, .nav ul { gap: .85rem; }
+}
+@media (max-width: 1020px) {
   .nav-toggle { display: inline-block; }
   .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: var(--s-2); background: var(--kraft) var(--grain); border-bottom: 3px solid var(--soil); padding: var(--s-2) var(--gutter) var(--s-3); }
   .nav.is-open { display: flex; }
   .nav ul { flex-direction: column; gap: 0; }
   .nav ul a { display: block; padding: .8rem 0; border-bottom: 1.5px dashed var(--line); font-size: 1.1rem; }
+}
+@media (max-width: 900px) {
   .hero .wrap, .dinners .wrap, .closing__card, .story, .section-head, .page-hero .wrap, .contact { grid-template-columns: 1fr; }
   .ways, .tags, .scale { grid-template-columns: 1fr; }
   .ways { max-width: 30rem; margin-inline: auto; }

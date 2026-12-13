@@ -33,7 +33,7 @@
           <li><a href="{resolve('/')}" aria-current={page.route.id === '/' ? 'page' : undefined}>Home</a></li>
           <li><a href="{resolve('/pricing/')}" aria-current={page.route.id === '/pricing' ? 'page' : undefined}>Shares &amp; pricing</a></li>
           <li><a href="{resolve('/about/')}" aria-current={page.route.id === '/about' ? 'page' : undefined}>About the farm</a></li>
-          <li><a href="{resolve('/blog/')}" aria-current={page.route.id === '/blog' ? 'page' : undefined}>Farm notes</a></li>
+          <li><a href="{resolve('/blog/')}" aria-current={['/blog', '/blog/page/[number]'].includes(page.route.id) ? 'page' : undefined}>Farm notes</a></li>
           <li><a href="{resolve('/contact/')}" aria-current={page.route.id === '/contact' ? 'page' : undefined}>Contact</a></li>
         </ul>
         <a class="btn btn--sm" href="{resolve('/pricing/')}">Join the CSA</a>
@@ -57,7 +57,7 @@
       </div>
       <div>
         <h2>Write to us</h2>
-        <ul><li><a href="mailto:hello@bramblecut.farm">hello@bramblecut.farm</a></li><li>(608) 555-0147</li><li>We answer after chores.</li></ul>
+        <ul><li><a href="mailto:support@dreamr.design">support@dreamr.design</a></li><li>(608) 555-0147</li><li>We answer after chores.</li></ul>
       </div>
       <p class="copy"><span>© {new Date().getFullYear()} Bramblecut Farm. Grown in Vernon County, Wisconsin.</span><span>Certified organic since 2014</span></p>
       <p class="theme-credit">Free theme by <a href="https://dreamr-design.github.io/dreamr-web" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>

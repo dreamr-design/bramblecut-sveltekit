@@ -1,5 +1,5 @@
 <script module>
-  export const metadata = {"title":"The first crates are radishes. Here is what to do with twenty of them.","date":"2026-06-17","description":"Roast them, pickle them, or butter them on toast like the French. Five ways through a June crate, sent in by members at the pickup table.","cover":"img/veg/radish.svg"};
+  export const metadata = {"title":"The first crates are radishes. Here is what to do with twenty of them.","date":"2026-06-17","description":"Roast them, pickle them, or butter them on toast like the French. Five ways through a June crate, sent in by members at the pickup table.","cover":"img/veg/radish.svg","alt":"A round red radish with a white tip and three green leaves"};
 </script>
 
 <script>
