@@ -49,7 +49,7 @@
                 <dt>Stand hours</dt><dd>Friday to Sunday, 9 am to 6 pm</dd>
                 <dt>Honor box</dt><dd>Every day. Pay in the coffee can, or tap a card on the reader.</dd>
                 <dt>Phone</dt><dd>(608) 555-0147</dd>
-                <dt>Email</dt><dd><a href="mailto:support@dreamr.design">support@dreamr.design</a></dd>
+                <dt>Email</dt><dd><a href="mailto:support@dreamrdesign.com">support@dreamrdesign.com</a></dd>
               </dl>
             </div>
             <div class="note">
